@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 28" width="1280" height="28" role="presentation">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3FE0FF" stop-opacity="0"/>
+    <stop offset="0.25" stop-color="#3FE0FF"/>
+    <stop offset="0.75" stop-color="#FF2BD6"/>
+    <stop offset="1" stop-color="#FF2BD6" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="glow" x="-30%" y="-300%" width="160%" height="700%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<style>
+  .dot{animation:mv 5s ease-in-out infinite alternate}
+  @keyframes mv{from{transform:translateX(-520px)}to{transform:translateX(520px)}}
+  .dia{animation:pl 3s ease-in-out infinite}
+  @keyframes pl{0%,100%{opacity:.55}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="40" y="13" width="1200" height="2" rx="1" fill="url(#g)" filter="url(#glow)"/>
+<rect class="dia" x="632" y="6" width="16" height="16" transform="rotate(45 640 14)" fill="#0B1030" stroke="#3FE0FF" stroke-width="2"/>
+<circle class="dot" cx="640" cy="14" r="5" fill="#FFFFFF" filter="url(#glow)"/>
+</svg>
